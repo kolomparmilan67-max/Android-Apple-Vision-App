@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FFV</string>
+    <string name="app_full_name">Future Floating Vision</string>
+    <string name="camera_permission_title">Kamerahozzáférés szükséges</string>
+    <string name="camera_permission_body">A FFV a hátlapi kamera élőképét használja valós idejű átengedéshez és helyi MediaPipe kézkövetéshez. Egyetlen képkocka sem kerül feltöltésre.</string>
+    <string name="camera_permission_grant">Kamera engedélyezése</string>
+    <string name="camera_permission_continue_touch">Folytatás kamera nélkül</string>
+    <string name="camera_permission_open_settings">Rendszerbeállítások megnyitása</string>
+    <string name="hand_tracking_active">Kézkövetés aktív</string>
+    <string name="hand_tracking_searching">Kéz keresése…</string>
+    <string name="hand_tracking_off">Kézkövetés ki</string>
+    <string name="hand_tracking_error">Kézkövetési hiba</string>
+</resources>

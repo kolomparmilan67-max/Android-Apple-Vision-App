@@ -1,0 +1,6 @@
+{
+  "name": "FFV",
+  "description": "Future Floating Vision – Vegyes valóság (mixed reality) rendszer élő hátlapi kamerás átengedéssel, MediaPipe kézkövetéssel és lebegő ablakos alkalmazásokkal magyar nyelven.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
